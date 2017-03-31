@@ -17,3 +17,7 @@ There is a list of libraries that are needed to compile the core features of GPU
 * [ste](https://sourceforge.net/projects/stl-ext/)
 
 Both of these supply CMake config files and so far are header only libraries
+
+Other libraries used in examples or addons, precompiled for MSVC (12,14) with script for cmake:
+
+* [gpuengine-deps](https://sourceforge.net/p/gpuengine/deps/HEAD/tree/)
