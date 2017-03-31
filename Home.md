@@ -8,3 +8,12 @@ We are using jenkins for builds and testing. Users are able to listen to build e
    * [jenkins](https://www.hipchat.com/gkKUfbB2X)
     * [gpue-users](https://www.hipchat.com/g7Q1kIJjL)
 * [gitter](https://gitter.im/gpuengine/)
+
+## Required libraries (3rdparties)
+
+There is a list of libraries that are needed to compile the core features of GPUEngine (for addons and some examples you will need more).
+
+* [glm](http://glm.g-truc.net) (tested with 0.9.8)
+* [ste](https://sourceforge.net/projects/stl-ext/)
+
+Both of these supply CMake config files and so far are header only libraries
