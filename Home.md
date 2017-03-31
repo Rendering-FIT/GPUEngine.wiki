@@ -21,3 +21,9 @@ Both of these supply CMake config files and so far are header only libraries
 Other libraries used in examples or addons, precompiled for MSVC (12,14) with script for cmake:
 
 * [gpuengine-deps](https://sourceforge.net/p/gpuengine/deps/HEAD/tree/)
+
+The cache.cmake is supplied to cmake via -C, e.g.:
+
+`$ cmake -C "./path/to/deps/MSVC2013-x64/cache.cmake" ...`
+
+This should automaticaly set the correct path for the dependencies to where you downloaded them so you don't need to manulay fill it in cmake gui (or worse).
