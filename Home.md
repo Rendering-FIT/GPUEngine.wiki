@@ -5,8 +5,8 @@ We are using jenkins for builds and testing. Users are able to listen to build e
 
 * [hipChat gpue team](https://gpue.hipchat.com)
  * guest access rooms
-   * [jenkins](https://www.hipchat.com/gkKUfbB2X)
-    * [gpue-users](https://www.hipchat.com/g7Q1kIJjL)
+   * [jenkins](https://www.hipchat.com/gXljFQuhx)
+    * [gpue-users](https://www.hipchat.com/gXjj2f70y)
 * [gitter](https://gitter.im/gpuengine/)
 
 ## Required libraries (3rdparties)
