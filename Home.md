@@ -3,10 +3,7 @@
 
 We are using jenkins for builds and testing. Users are able to listen to build events and chat with devs and other users on the services bellow. Although we didn't guarantee that anyone will listen :).
 
-* [hipChat gpue team](https://gpue.hipchat.com)
- * guest access rooms
-   * [jenkins](https://www.hipchat.com/gXljFQuhx)
-    * [gpue-users](https://www.hipchat.com/gXjj2f70y)
+* ~[hipChat gpue team](https://gpue.hipchat.com)~ [stride](https://app.stride.com/)
 * [gitter](https://gitter.im/gpuengine/)
 
 ## Required libraries (3rdparties)
