@@ -6,6 +6,9 @@ We are using jenkins for builds and testing. Users are able to listen to build e
 * ~[hipChat gpue team](https://gpue.hipchat.com)~ [stride](https://app.stride.com/)
 * [gitter](https://gitter.im/gpuengine/)
 
+## Examples
+Here are some example applications for geGL package: [GPUEngine examples](https://github.com/forry/GPUEngine-examples)
+
 ## Required libraries (3rdparties)
 
 There is a list of libraries that are needed to compile the core features of GPUEngine (for addons and some examples you will need more).
