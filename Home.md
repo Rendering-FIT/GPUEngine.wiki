@@ -1,4 +1,5 @@
 # GPUEngine
+**32bit builds are NOT SUPPORTED!**
 ## Info
 
 We are using jenkins for builds and testing. Users are able to listen to build events and chat with devs and other users on the services below. Although we didn't guarantee that anyone will listen :).
