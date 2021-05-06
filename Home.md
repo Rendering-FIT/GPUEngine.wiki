@@ -1,12 +1,6 @@
 # GPUEngine
-**32bit builds are NOT SUPPORTED!**
 ## Info
-
-We are using jenkins for builds and testing. Users are able to listen to build events and chat with devs and other users on the services below. Although we didn't guarantee that anyone will listen :).
-
-* ~[hipChat gpue team](https://gpue.hipchat.com)~ [stride](https://app.stride.com/)
-* [gitter](https://gitter.im/gpuengine/)
-
+**32bit builds are NOT SUPPORTED!**
 ## Examples
 Here are some example applications for geGL package: [GPUEngine examples](https://github.com/forry/GPUEngine-examples)
 
